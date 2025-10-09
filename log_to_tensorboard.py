@@ -4,7 +4,7 @@ import os
 from tensorboardX import SummaryWriter
 
 # === Настройки ===
-LOG_PATH = ""llm-checkpoints/main.log""
+LOG_PATH = "llm-checkpoints/main.log"
 RUN_DIR = "runs/llm_train"
 
 writer = SummaryWriter(RUN_DIR)
@@ -42,3 +42,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
